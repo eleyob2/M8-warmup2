@@ -1,0 +1,25 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: antiquewhite;
+}
+
+#scene-image {
+  width: 60%;
+  max-width: 500px;
+  display: block;
+  margin: 20px auto;
+}
+
+#scene-text {
+  max-width: 600px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+#choices-container {
+  margin-top: 20px;
+}
